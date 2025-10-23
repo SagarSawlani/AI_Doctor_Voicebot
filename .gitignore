@@ -1,0 +1,66 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# **AUDIO FILES - Generated audio outputs**
+*.mp3
+*.wav
+*.ogg
+*.flac
+
+
+.cache/
+__pycache__/
+
+.elevenlabs/
+
+.groq/
+
+# Python packaging
+dist/
+build/
+*.egg-info/
+
+
+# Log files
+*.log
+logs/
+
+# **PROJECT-SPECIFIC TEMP FILES**
+temp/
+tmp/
+
+
+temp_audio/
+recordings/
+
+uploaded_images/
+temp_images/
